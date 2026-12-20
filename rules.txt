@@ -8,5 +8,6 @@
          "github workflow follows two long-lived branches which are main and development and the main
           is for production and you can't make merges directly into it from short-lived branches, the merges are made from
           development branch not any other branch"
+          "Never push directly to main branch, changes reach main branch through a pull request"
     ]
 }
