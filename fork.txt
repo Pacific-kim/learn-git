@@ -1,3 +1,6 @@
 {
- "This file came from the 'learn-git' repo on the section of learning all about git"
+ message:[
+ "This file came from the 'learn-git' repo on the section of learning all about git",
+ "This is the second comment to test changes made to the upstream repo"
+ ]
 }
