@@ -2,5 +2,7 @@
  message:[
  "This file came from the 'learn-git' repo on the section of learning all about git",
  "This is the second comment to test changes made to the upstream repo"
+ "the command git push --force-with-lease is more safer that git push --force
+  since it refuses push when someone else has pushed since you last fetched "
  ]
 }
