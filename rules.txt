@@ -1,0 +1,8 @@
+{
+    rules:[
+        "When collaborating never push to the main branch,you push a branch of a feature for example,
+         QA team reviews it and merges it to main branch,since ",
+         
+         "You can choose your workflow either use the Github workflow or the git workflow"
+    ]
+}
