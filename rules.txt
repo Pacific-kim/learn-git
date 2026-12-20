@@ -1,8 +1,12 @@
 {
     rules:[
         "When collaborating never push to the main branch,you push a branch of a feature for example,
-         QA team reviews it and merges it to main branch,since ",
+         QA team reviews it and merges it to main branch,since merging directly could cause several problems",
          
-         "You can choose your workflow either use the Github workflow or the git workflow"
+         "You can choose your workflow either use the Github workflow or the git workflow",
+         "git workflow follows a streamlined single long-term main branch where short-lived ones are merged"
+         "github workflow follows two long-lived branches which are main and development and the main
+          is for production and you can't make merges directly into it from short-lived branches, the merges are made from
+          development branch not any other branch"
     ]
 }
